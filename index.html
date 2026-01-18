@@ -1,1 +1,109 @@
-index.html
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Global Snow Day Predictor | Snow Day Calculator</title>
+  <meta name="description" content="Estimate the probability of snow days (school closures & delays) using live weather signals and historical winter trends." />
+  <style>
+    body{font-family:Arial,system-ui,-apple-system,Segoe UI,Roboto; margin:0; color:#111; background:#fff;}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px;}
+    .nav{display:flex; gap:14px; flex-wrap:wrap; padding:12px 0; border-bottom:1px solid #eee;}
+    .nav a{color:#4c1d95; text-decoration:none; font-weight:600;}
+    .hero{padding:28px 0 12px;}
+    h1{font-size:34px; margin:0 0 10px;}
+    .sub{font-size:16px; line-height:1.6; color:#333; max-width:820px;}
+    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;}
+    .btn{display:inline-block; padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:700;}
+    .btn.primary{background:#7c3aed; color:#fff;}
+    .btn.ghost{border:2px solid #7c3aed; color:#7c3aed;}
+    section{padding:18px 0; border-top:1px solid #f2f2f2;}
+    h2{margin:0 0 10px; font-size:22px;}
+    p{margin:0 0 10px; line-height:1.7; color:#222;}
+    .card{background:#fafafa; border:1px solid #eee; border-radius:16px; padding:16px;}
+    .small{font-size:14px; color:#444;}
+    footer{padding:18px 0; border-top:1px solid #eee; margin-top:18px; color:#555; font-size:13px;}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="#overview">Overview</a>
+      <a href="#how">How It Works</a>
+      <a href="#who">Who It’s For</a>
+      <a href="#links">Links</a>
+    </div>
+
+    <div class="hero">
+      <h1>Global Snow Day Predictor ❄️</h1>
+      <p class="sub">
+        Get a quick, easy-to-read estimate of how likely a <strong>snow day</strong> is in your area — including
+        school closures, delays, and winter travel disruptions. Unlike basic forecasts, this approach uses live weather
+        signals plus historical winter patterns to produce a clear probability score.
+      </p>
+
+      <div class="cta">
+        <!-- YOUR MAIN LINK (add your real tool URL here) -->
+        <a class="btn primary" href="https://snowdayaicalculator.com/" target="_blank" rel="noopener">Try Snow Day AI Calculator</a>
+
+        <!-- OPTIONAL: link to the GitHub calculator app you mentioned -->
+        <a class="btn ghost" href="https://snowdaycalculatorapp.github.io/Snow-Day-Calculator/" target="_blank" rel="noopener">
+          See Example GitHub Page
+        </a>
+      </div>
+      <p class="small">Tip: Keep anchor text natural (“Snow Day AI Calculator”, “Snow Day Predictor”).</p>
+    </div>
+
+    <section id="overview">
+      <h2>Overview ❄️</h2>
+      <div class="card">
+        <p>
+          The Global Snow Day Predictor is an online estimator built to help you plan ahead during winter storms.
+          It evaluates the chance of weather-related interruptions by combining real-time conditions with what typically
+          happens in similar storms.
+        </p>
+        <p>
+          Instead of guessing from a single snowfall number, it considers multiple signals and turns them into a simple
+          percentage you can understand in seconds.
+        </p>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works</h2>
+      <p>
+        The calculator checks live weather factors such as temperature, snowfall rate, wind, timing of the storm, and
+        potential ice risk. Then it compares those inputs against historical winter outcomes and common closure behavior.
+      </p>
+      <p>
+        You enter your city, ZIP/postal code, or location, and the tool returns a probability score that helps you judge
+        whether a closure or delay is more likely than a normal school day.
+      </p>
+    </section>
+
+    <section id="who">
+      <h2>Who It’s For 🌨️</h2>
+      <p>
+        This tool is useful for students, parents, educators, commuters, and anyone who needs to make quick decisions
+        when winter weather hits. It’s especially helpful early morning before official announcements are posted.
+      </p>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <p><strong>Main tool:</strong> <a href="https://snowdayaicalculator.com/" target="_blank" rel="noopener">Snow Day AI Calculator</a></p>
+      <p><strong>Example GitHub page:</strong> <a href="https://snowdaycalculatorapp.github.io/Snow-Day-Calculator/" target="_blank" rel="noopener">Snow-Day-Calculator (GitHub Pages)</a></p>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Snow Day Predictor. Predictions are estimates; local authorities make final closure decisions.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
